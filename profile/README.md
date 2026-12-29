@@ -1,8 +1,10 @@
 [![Portsprout • Air, Jack and Volt. Three concepts for a tiny open source subnet router.](https://raw.githubusercontent.com/portsprout/portsprout/main/design/banner.jpg)](https://github.com/portsprout/portsprout)
 
-**Portsprout** is an open source project exploring tiny gateways for remote access to a local network. The aim is to reach a device that cannot run its own VPN client, using a gateway small enough to plug straight into a spare port.
+**Build your own tiny VPN gateway.** Portsprout publishes open source guides and design files for reaching devices that cannot run their own VPN client. Bring your own hardware, pick a VPN and keep control of your network. No Portsprout account or subscription is required.
 
-We're starting with **Rust and an ESP32-C3 SuperMini**. Our first experiment measures how much memory remains after Wi-Fi connects. Air, Jack and Volt are design concepts. Firmware and hardware tests are still ahead.
+[Start with a Raspberry Pi](https://github.com/portsprout/portsprout/blob/main/guides/README.md) and choose [WireGuard](https://github.com/portsprout/portsprout/blob/main/guides/wireguard.md), [Tailscale](https://github.com/portsprout/portsprout/blob/main/guides/tailscale.md) or [NetBird](https://github.com/portsprout/portsprout/blob/main/guides/netbird.md). Try the two-port test and tell us what worked.
+
+We're also [experimenting with Rust on the ESP32-C3 SuperMini](https://github.com/portsprout/portsprout/blob/main/guides/esp32-c3.md). Air, Jack and Volt are design concepts. The Linux guides are open for testing and there is no microcontroller VPN release yet.
 
 [Explore the project](https://github.com/portsprout/portsprout) · [Read the bench plan](https://github.com/portsprout/portsprout/blob/main/BENCH.md) · [Get the design kit](https://github.com/portsprout/portsprout/tree/main/design) · [Join the discussion](https://github.com/portsprout/portsprout/issues)
 
